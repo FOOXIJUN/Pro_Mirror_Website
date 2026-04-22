@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>装饰镜 | Pro Mirror</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="decorative">
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="index.html#home" class="logo">Pro Mirror</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+        <nav class="site-nav" id="siteNav">
+          <ul>
+            <li><a data-i18n="nav_home" href="index.html#home">首页</a></li>
+            <li class="has-submenu">
+              <a data-i18n="nav_product" href="index.html#products">产品</a>
+              <ul class="submenu">
+                <li><a data-i18n="cat_bathroom" href="bathroom-vanity-desk-mirror.html">浴室镜</a></li>
+                <li><a data-i18n="cat_fullbody" href="fullbody-floor-mirror.html">全身镜</a></li>
+                <li><a data-i18n="cat_decorative" href="decorative-wall-mirror.html">装饰镜</a></li>
+                <li><a data-i18n="cat_smart" href="smart-led-mirror.html">LED 智能镜</a></li>
+              </ul>
+            </li>
+            <li><a data-i18n="nav_support" href="index.html#support">支持</a></li>
+          </ul>
+        </nav>
+        <div class="controls-wrap">
+          <label class="lang-wrap" for="languageSelect">
+            <span data-i18n="language_label">语言</span>
+            <select id="languageSelect" class="lang-select">
+              <option value="zh">中文</option>
+              <option value="en">English</option>
+            </select>
+          </label>
+          <button class="theme-toggle" id="themeToggle">Dark Mode</button>
+          <span class="cart-badge"><span data-i18n="cart">购物车</span>: <strong id="cartCount">0</strong></span>
+        </div>
+      </div>
+    </header>
+
+    <main class="container detail-page">
+      <a class="text-link" data-i18n="back_to_products" href="index.html#products">返回产品列表</a>
+      <h1 data-i18n="decorative_title">装饰镜</h1>
+      <p data-i18n="decorative_desc">提供多种造型与边框材质，适合打造客厅、玄关及展示空间视觉焦点。</p>
+      <div class="shop-grid">
+        <article class="product-card">
+          <img src="images/decorative-wall/product-01.jpg" alt="decorative mirror product 1" />
+          <h3 data-i18n="decorative_item_1">弧形木框墙镜 70cm</h3>
+          <p class="price">RM 349</p>
+          <button class="btn add-cart-btn" data-i18n="add_to_cart">加入购物车</button>
+        </article>
+        <article class="product-card">
+          <img src="images/decorative-wall/product-02.jpg" alt="decorative mirror product 2" />
+          <h3 data-i18n="decorative_item_2">艺术不规则镜 68cm</h3>
+          <p class="price">RM 389</p>
+          <button class="btn add-cart-btn" data-i18n="add_to_cart">加入购物车</button>
+        </article>
+        <article class="product-card">
+          <img src="images/decorative-wall/product-03.jpg" alt="decorative mirror product 3" />
+          <h3 data-i18n="decorative_item_3">现代圆形墙镜 80cm</h3>
+          <p class="price">RM 429</p>
+          <button class="btn add-cart-btn" data-i18n="add_to_cart">加入购物车</button>
+        </article>
+        <article class="product-card">
+          <img src="images/decorative-wall/product-04.jpg" alt="decorative mirror product 4" />
+          <h3 data-i18n="decorative_item_4">复古金属边框镜 75cm</h3>
+          <p class="price">RM 469</p>
+          <button class="btn add-cart-btn" data-i18n="add_to_cart">加入购物车</button>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h4 data-i18n="company_details">公司信息</h4>
+          <p data-i18n="owner_line">负责人：Eric Foo</p>
+          <p>Email: xijunfoo@gmail.com</p>
+          <p>Phone: +60 12-345 6789</p>
+        </div>
+        <div>
+          <h4 data-i18n="social_media">社交媒体</h4>
+          <p><a href="#">Instagram</a></p>
+          <p><a href="#">Facebook</a></p>
+          <p><a href="#">LinkedIn</a></p>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Pro Mirror. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

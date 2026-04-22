@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pro Mirror Website</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="#home" class="logo">Pro Mirror</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+        <nav class="site-nav" id="siteNav">
+          <ul>
+            <li><a data-i18n="nav_home" href="#home">首页</a></li>
+            <li class="has-submenu">
+              <a data-i18n="nav_product" href="#products">产品</a>
+              <ul class="submenu">
+                <li><a data-i18n="cat_bathroom" href="bathroom-vanity-desk-mirror.html">浴室镜</a></li>
+                <li><a data-i18n="cat_fullbody" href="fullbody-floor-mirror.html">全身镜</a></li>
+                <li><a data-i18n="cat_decorative" href="decorative-wall-mirror.html">装饰镜</a></li>
+                <li><a data-i18n="cat_smart" href="smart-led-mirror.html">LED 智能镜</a></li>
+              </ul>
+            </li>
+            <li><a data-i18n="nav_support" href="#support">支持</a></li>
+          </ul>
+        </nav>
+        <div class="controls-wrap">
+          <label class="lang-wrap" for="languageSelect">
+            <span data-i18n="language_label">语言</span>
+            <select id="languageSelect" class="lang-select">
+              <option value="zh">中文</option>
+              <option value="en">English</option>
+            </select>
+          </label>
+          <button class="theme-toggle" id="themeToggle">Dark Mode</button>
+          <span class="cart-badge"><span data-i18n="cart">购物车</span>: <strong id="cartCount">0</strong></span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="container hero-content">
+          <h1 data-i18n="home_title">高端镜面解决方案，打造质感空间</h1>
+          <p data-i18n="home_desc">适配网页与手机浏览，帮助你快速筛选镜类产品并体验简易加入购物车流程。</p>
+          <a data-i18n="home_cta" href="#products" class="btn">浏览产品</a>
+        </div>
+      </section>
+
+      <section id="products" class="products container">
+        <h2 data-i18n="product_categories">产品分类</h2>
+        <div class="grid">
+          <article class="card">
+            <img
+              class="category-image"
+              src="images/bathroom-vanity-desk/product-01.jpg"
+              alt="浴室镜分类图片"
+            />
+            <h3 data-i18n="cat_bathroom">浴室镜</h3>
+            <p data-i18n="home_cat_desc_1">注重日常梳妆、桌面摆放与防潮设计。</p>
+            <a class="text-link" data-i18n="view_details" href="bathroom-vanity-desk-mirror.html">查看详情</a>
+          </article>
+          <article class="card">
+            <img
+              class="category-image"
+              src="images/fullbody-floor/product-01.jpg"
+              alt="全身镜分类图片"
+            />
+            <h3 data-i18n="cat_fullbody">全身镜</h3>
+            <p data-i18n="home_cat_desc_2">满足穿搭检查与空间放大视觉效果。</p>
+            <a class="text-link" data-i18n="view_details" href="fullbody-floor-mirror.html">查看详情</a>
+          </article>
+          <article class="card">
+            <img
+              class="category-image"
+              src="images/decorative-wall/product-01.jpg"
+              alt="装饰镜分类图片"
+            />
+            <h3 data-i18n="cat_decorative">装饰镜</h3>
+            <p data-i18n="home_cat_desc_3">兼具墙面装饰美感和实用反射功能。</p>
+            <a class="text-link" data-i18n="view_details" href="decorative-wall-mirror.html">查看详情</a>
+          </article>
+          <article class="card">
+            <img
+              class="category-image"
+              src="images/smart-led/product-01.jpg"
+              alt="LED智能镜分类图片"
+            />
+            <h3 data-i18n="cat_smart">LED 智能镜</h3>
+            <p data-i18n="home_cat_desc_4">科技体验与高级家居风格结合。</p>
+            <a class="text-link" data-i18n="view_details" href="smart-led-mirror.html">查看详情</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="support" class="support">
+        <div class="container support-content">
+          <h2 data-i18n="nav_support">支持</h2>
+          <p data-i18n="support_desc">如需产品资料、报价或售后协助，请联系 Eric Foo。</p>
+          <a class="btn" data-i18n="contact_support" href="mailto:xijunfoo@gmail.com">联系支持</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h4 data-i18n="company_details">公司信息</h4>
+          <p data-i18n="owner_line">负责人：Eric Foo</p>
+          <p>Email: xijunfoo@gmail.com</p>
+          <p>Phone: +60 12-345 6789</p>
+        </div>
+        <div>
+          <h4 data-i18n="social_media">社交媒体</h4>
+          <p><a href="#">Instagram</a></p>
+          <p><a href="#">Facebook</a></p>
+          <p><a href="#">LinkedIn</a></p>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Pro Mirror. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
